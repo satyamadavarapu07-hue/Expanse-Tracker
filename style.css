@@ -1,49 +1,151 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial;
-    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
     display: flex;
     justify-content: center;
-    margin-top: 50px;
+    align-items: center;
+    margin: 0;
 }
 
 .container {
     background: white;
-    padding: 20px;
-    width: 350px;
-    border-radius: 10px;
+    padding: 25px;
+    width: 400px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
     text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+#balance {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
 }
 
 .summary {
     display: flex;
     justify-content: space-between;
-    margin: 20px 0;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.summary div {
+    flex: 1;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.summary h4 {
+    margin: 0 0 8px;
+    color: #555;
+}
+
+#income {
+    color: #16a34a;
+    font-weight: bold;
+}
+
+#expense {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+.form {
+    margin-bottom: 20px;
 }
 
 .form input {
-    width: 90%;
-    padding: 8px;
-    margin: 5px 0;
+    width: 100%;
+    padding: 12px;
+    margin: 6px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
 }
 
-button {
-    padding: 8px;
-    width: 95%;
-    background: green;
+.form input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    background: #667eea;
     color: white;
     border: none;
+    border-radius: 8px;
+    font-size: 15px;
     cursor: pointer;
+    transition: 0.3s;
+}
+
+.form button:hover {
+    background: #5568d8;
+    transform: translateY(-2px);
 }
 
 ul {
     list-style: none;
     padding: 0;
+    margin: 0;
 }
 
 li {
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    padding: 8px;
-    margin: 5px 0;
-    background: #eee;
+    gap: 10px;
+    padding: 12px;
+    margin: 10px 0;
+    background: #f8f9fa;
+    border-left: 5px solid #667eea;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+li:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Transaction amount */
+li span {
+    font-weight: bold;
+}
+
+/* Delete button */
+li button {
+    width: 28px;
+    height: 28px;
+    border: none;
+    border-radius: 50%;
+    background: #ff4d4d;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+li button:hover {
+    background: #d90429;
+    transform: rotate(90deg) scale(1.1);
 }
